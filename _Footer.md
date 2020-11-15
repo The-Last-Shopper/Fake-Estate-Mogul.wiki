@@ -1,1 +1,0 @@
-i dont know what a footer is or does, time to find out
